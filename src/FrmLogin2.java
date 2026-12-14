@@ -97,11 +97,9 @@ public class FrmLogin2 extends javax.swing.JFrame {
         setLocationRelativeTo(null);
         getContentPane().setLayout(new java.awt.GridLayout(1, 2));
 
-        // --- Left Panel ---
         jPanelBox.setOpaque(false);
         jPanelBox.setLayout(new javax.swing.BoxLayout(jPanelBox, javax.swing.BoxLayout.Y_AXIS));
 
-        jLabelTooth.setIcon(new ToothIcon(90, 100));
         jLabelTooth.setAlignmentX(CENTER_ALIGNMENT);
 
         jLabelTitle.setFont(new java.awt.Font("Arial", java.awt.Font.BOLD, 24));
@@ -130,7 +128,6 @@ public class FrmLogin2 extends javax.swing.JFrame {
         jPanelLeft.add(jPanelBox);
         getContentPane().add(jPanelLeft);
 
-        // --- Right Panel ---
         jPanelRight.setBackground(new java.awt.Color(245, 245, 240));
         jPanelRight.setLayout(new java.awt.GridBagLayout());
 
@@ -142,7 +139,6 @@ public class FrmLogin2 extends javax.swing.JFrame {
         jLabelHeading.setText("Sign in to your account");
         jLabelHeading.setAlignmentX(LEFT_ALIGNMENT);
 
-        // Username Section
         jLabelUserTitle.setFont(new java.awt.Font("Arial", java.awt.Font.BOLD, 11));
         jLabelUserTitle.setForeground(new java.awt.Color(51, 51, 51));
         jLabelUserTitle.setText("USERNAME");
@@ -154,9 +150,8 @@ public class FrmLogin2 extends javax.swing.JFrame {
         jPanelUserRow.setPreferredSize(new java.awt.Dimension(340, 42));
         jPanelUserRow.setLayout(new java.awt.BorderLayout());
 
-        jLabelUserIcon.setBackground(new java.awt.Color(211, 217, 230));
+        jLabelUserIcon.setBackground(new java.awt.Color(228, 232, 240));
         jLabelUserIcon.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        jLabelUserIcon.setIcon(new UserIcon());
         jLabelUserIcon.setOpaque(true);
         jLabelUserIcon.setPreferredSize(new java.awt.Dimension(44, 42));
 
@@ -167,7 +162,6 @@ public class FrmLogin2 extends javax.swing.JFrame {
         jPanelUserRow.add(jLabelUserIcon, java.awt.BorderLayout.WEST);
         jPanelUserRow.add(txtUsername, java.awt.BorderLayout.CENTER);
 
-        // Password Section
         jLabelPassTitle.setFont(new java.awt.Font("Arial", java.awt.Font.BOLD, 11));
         jLabelPassTitle.setForeground(new java.awt.Color(51, 51, 51));
         jLabelPassTitle.setText("PASSWORD");
@@ -179,9 +173,8 @@ public class FrmLogin2 extends javax.swing.JFrame {
         jPanelPassRow.setPreferredSize(new java.awt.Dimension(340, 42));
         jPanelPassRow.setLayout(new java.awt.BorderLayout());
 
-        jLabelLockIcon.setBackground(new java.awt.Color(211, 217, 230));
+        jLabelLockIcon.setBackground(new java.awt.Color(228, 232, 240));
         jLabelLockIcon.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        jLabelLockIcon.setIcon(new LockIcon());
         jLabelLockIcon.setOpaque(true);
         jLabelLockIcon.setPreferredSize(new java.awt.Dimension(44, 42));
 
@@ -189,7 +182,6 @@ public class FrmLogin2 extends javax.swing.JFrame {
         txtPassword.setBorder(new EmptyBorder(0, 12, 0, 8));
         txtPassword.setOpaque(false);
 
-        jLabelEyeIcon.setIcon(new EyeIcon());
         jLabelEyeIcon.setBorder(new EmptyBorder(0, 0, 0, 10));
         jLabelEyeIcon.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         final char defaultEcho = txtPassword.getEchoChar();
@@ -204,7 +196,6 @@ public class FrmLogin2 extends javax.swing.JFrame {
         jPanelPassRow.add(txtPassword, java.awt.BorderLayout.CENTER);
         jPanelPassRow.add(jLabelEyeIcon, java.awt.BorderLayout.EAST);
 
-        // Role Section
         jLabelRoleTitle.setFont(new java.awt.Font("Arial", java.awt.Font.BOLD, 11));
         jLabelRoleTitle.setForeground(new java.awt.Color(51, 51, 51));
         jLabelRoleTitle.setText("SELECT ROLE");
@@ -217,7 +208,6 @@ public class FrmLogin2 extends javax.swing.JFrame {
         cmbRole.setMaximumSize(new java.awt.Dimension(Integer.MAX_VALUE, 42));
         cmbRole.setPreferredSize(new java.awt.Dimension(340, 42));
 
-        // Login Button
         btnLogin.setBackground(new java.awt.Color(63, 90, 138));
         btnLogin.setForeground(new java.awt.Color(255, 255, 255));
         btnLogin.setFont(new java.awt.Font("Arial", java.awt.Font.BOLD, 14));
@@ -235,7 +225,6 @@ public class FrmLogin2 extends javax.swing.JFrame {
         });
         getRootPane().setDefaultButton(btnLogin);
 
-        // Assemble Form
         jPanelForm.add(jLabelHeading);
         jPanelForm.add(Box.createVerticalStrut(28));
         jPanelForm.add(jLabelUserTitle);
@@ -301,68 +290,6 @@ public class FrmLogin2 extends javax.swing.JFrame {
                 g2.drawString(hint, in.left, (getHeight() + g2.getFontMetrics().getAscent() - g2.getFontMetrics().getDescent()) / 2);
                 g2.dispose();
             }
-        }
-    }
-
-    static abstract class DrawnIcon implements Icon {
-        final int w, h;
-        DrawnIcon(int w, int h) { this.w = w; this.h = h; }
-        public int getIconWidth()  { return w; }
-        public int getIconHeight() { return h; }
-        public void paintIcon(Component c, Graphics g, int x, int y) {
-            Graphics2D g2 = (Graphics2D) g.create();
-            g2.setRenderingHint(RenderingHints.KEY_ANTIALIASING, RenderingHints.VALUE_ANTIALIAS_ON);
-            g2.translate(x, y);
-            draw(g2);
-            g2.dispose();
-        }
-        abstract void draw(Graphics2D g2);
-    }
-
-    static class ToothIcon extends DrawnIcon {
-        ToothIcon(int w, int h) { super(w, h); }
-        void draw(Graphics2D g2) {
-            Path2D p = new Path2D.Double();
-            p.moveTo(0.5*w, 0.18*h);
-            p.curveTo(0.40*w, 0.04*h, 0.08*w, 0.00*h, 0.05*w, 0.30*h);
-            p.curveTo(0.02*w, 0.55*h, 0.20*w, 0.60*h, 0.25*w, 0.80*h);
-            p.curveTo(0.28*w, 0.98*h, 0.40*w, 1.00*h, 0.43*w, 0.80*h);
-            p.curveTo(0.46*w, 0.66*h, 0.54*w, 0.66*h, 0.57*w, 0.80*h);
-            p.curveTo(0.60*w, 1.00*h, 0.72*w, 0.98*h, 0.75*w, 0.80*h);
-            p.curveTo(0.80*w, 0.60*h, 0.98*w, 0.55*h, 0.95*w, 0.30*h);
-            p.curveTo(0.92*w, 0.00*h, 0.60*w, 0.04*h, 0.5*w, 0.18*h);
-            p.closePath();
-            g2.setColor(new java.awt.Color(255, 255, 255));
-            g2.fill(p);
-        }
-    }
-
-    static class UserIcon extends DrawnIcon {
-        UserIcon() { super(22, 22); }
-        void draw(Graphics2D g2) {
-            g2.setColor(new java.awt.Color(34, 34, 34));
-            g2.fill(new Ellipse2D.Double(6, 1, 10, 10));
-            g2.fill(new Arc2D.Double(2, 12, 18, 18, 0, 180, Arc2D.PIE));
-        }
-    }
-
-    static class LockIcon extends DrawnIcon {
-        LockIcon() { super(22, 22); }
-        void draw(Graphics2D g2) {
-            g2.setColor(new java.awt.Color(34, 34, 34));
-            g2.setStroke(new BasicStroke(2.2f));
-            g2.draw(new Arc2D.Double(5, 1, 12, 14, 0, 180, Arc2D.OPEN));
-            g2.fill(new RoundRectangle2D.Double(3, 9, 16, 12, 3, 3));
-        }
-    }
-
-    static class EyeIcon extends DrawnIcon {
-        EyeIcon() { super(26, 18); }
-        void draw(Graphics2D g2) {
-            g2.setColor(new java.awt.Color(34, 34, 34));
-            g2.setStroke(new BasicStroke(2f));
-            g2.draw(new Ellipse2D.Double(1.5, 2.5, 23, 13));
-            g2.fill(new Ellipse2D.Double(8, 4.5, 10, 10));
         }
     }
 
