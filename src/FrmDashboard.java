@@ -3,9 +3,9 @@
 import java.awt.*;
 import javax.swing.*;
 
-public class FrmDashboard extends javax.swing.JFrame {
+public class FrmDashboard_1 extends javax.swing.JFrame {
 
-    public FrmDashboard() {
+    public FrmDashboard_1() {
         initComponents();
     }
 
@@ -118,7 +118,6 @@ public class FrmDashboard extends javax.swing.JFrame {
         lblDashboardIcon.setFont(new java.awt.Font("SansSerif", 0, 16));
         lblDashboardIcon.setForeground(new java.awt.Color(30, 58, 110));
         lblDashboardIcon.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        lblDashboardIcon.setText("\u2302");
         pnlDashboard.add(lblDashboardIcon);
         lblDashboardIcon.setBounds(14, 5, 28, 28);
 
@@ -139,7 +138,6 @@ public class FrmDashboard extends javax.swing.JFrame {
         lblPatientsIcon.setFont(new java.awt.Font("SansSerif", 0, 16));
         lblPatientsIcon.setForeground(new java.awt.Color(255, 255, 255));
         lblPatientsIcon.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        lblPatientsIcon.setText("\u263a");
         pnlPatients.add(lblPatientsIcon);
         lblPatientsIcon.setBounds(14, 5, 28, 28);
 
@@ -160,7 +158,6 @@ public class FrmDashboard extends javax.swing.JFrame {
         lblAppointmentsIcon.setFont(new java.awt.Font("SansSerif", 0, 16));
         lblAppointmentsIcon.setForeground(new java.awt.Color(255, 255, 255));
         lblAppointmentsIcon.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        lblAppointmentsIcon.setText("\u25a6");
         pnlAppointments.add(lblAppointmentsIcon);
         lblAppointmentsIcon.setBounds(14, 5, 28, 28);
 
@@ -181,7 +178,6 @@ public class FrmDashboard extends javax.swing.JFrame {
         lblInvoicesIcon.setFont(new java.awt.Font("SansSerif", 0, 16));
         lblInvoicesIcon.setForeground(new java.awt.Color(255, 255, 255));
         lblInvoicesIcon.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        lblInvoicesIcon.setText("\u2263");
         pnlInvoices.add(lblInvoicesIcon);
         lblInvoicesIcon.setBounds(14, 5, 28, 28);
 
@@ -202,7 +198,6 @@ public class FrmDashboard extends javax.swing.JFrame {
         lblNotificationsIcon.setFont(new java.awt.Font("SansSerif", 0, 16));
         lblNotificationsIcon.setForeground(new java.awt.Color(255, 255, 255));
         lblNotificationsIcon.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        lblNotificationsIcon.setText("\u25c9");
         pnlNotifications.add(lblNotificationsIcon);
         lblNotificationsIcon.setBounds(14, 5, 28, 28);
 
@@ -223,7 +218,6 @@ public class FrmDashboard extends javax.swing.JFrame {
         lblSettingsIcon.setFont(new java.awt.Font("SansSerif", 0, 16));
         lblSettingsIcon.setForeground(new java.awt.Color(255, 255, 255));
         lblSettingsIcon.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        lblSettingsIcon.setText("\u2699");
         pnlSettings.add(lblSettingsIcon);
         lblSettingsIcon.setBounds(14, 5, 28, 28);
 
@@ -255,7 +249,6 @@ public class FrmDashboard extends javax.swing.JFrame {
         lblLogoutIcon.setFont(new java.awt.Font("SansSerif", 0, 16));
         lblLogoutIcon.setForeground(new java.awt.Color(255, 255, 255));
         lblLogoutIcon.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        lblLogoutIcon.setText("\u21e5");
         pnlLogout.add(lblLogoutIcon);
         lblLogoutIcon.setBounds(14, 5, 28, 28);
 
@@ -278,7 +271,6 @@ public class FrmDashboard extends javax.swing.JFrame {
         lblMenu.setFont(new java.awt.Font("SansSerif", 0, 22));
         lblMenu.setForeground(new java.awt.Color(30, 58, 110));
         lblMenu.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        lblMenu.setText("\u2630");
         pnlTop.add(lblMenu);
         lblMenu.setBounds(18, 12, 40, 40);
 
@@ -290,10 +282,9 @@ public class FrmDashboard extends javax.swing.JFrame {
         lblWelcome.setBounds(560, 12, 250, 40);
 
         lblAvatar.setFont(new java.awt.Font("SansSerif", 0, 16));
-        lblAvatar.setBackground(new java.awt.Color(220, 229, 245));
+        lblAvatar.setBackground(new java.awt.Color(255, 255, 255));
         lblAvatar.setForeground(new java.awt.Color(30, 58, 110));
         lblAvatar.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        lblAvatar.setText("\u263a");
         pnlTop.add(lblAvatar);
         lblAvatar.setBounds(824, 16, 32, 32);
 
@@ -305,10 +296,9 @@ public class FrmDashboard extends javax.swing.JFrame {
         pnlTotalCard.setLayout(null);
 
         lblTotalIcon.setFont(new java.awt.Font("SansSerif", 1, 18));
-        lblTotalIcon.setBackground(new java.awt.Color(220, 229, 245));
+        lblTotalIcon.setBackground(new java.awt.Color(255, 255, 255));
         lblTotalIcon.setForeground(new java.awt.Color(30, 58, 110));
         lblTotalIcon.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        lblTotalIcon.setText("\u263a");
         pnlTotalCard.add(lblTotalIcon);
         lblTotalIcon.setBounds(18, 16, 48, 48);
 
@@ -334,10 +324,9 @@ public class FrmDashboard extends javax.swing.JFrame {
         pnlApptsCard.setLayout(null);
 
         lblApptsIcon.setFont(new java.awt.Font("SansSerif", 1, 18));
-        lblApptsIcon.setBackground(new java.awt.Color(220, 229, 245));
+        lblApptsIcon.setBackground(new java.awt.Color(255, 255, 255));
         lblApptsIcon.setForeground(new java.awt.Color(30, 58, 110));
         lblApptsIcon.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        lblApptsIcon.setText("\u25a6");
         pnlApptsCard.add(lblApptsIcon);
         lblApptsIcon.setBounds(18, 16, 48, 48);
 
@@ -363,10 +352,9 @@ public class FrmDashboard extends javax.swing.JFrame {
         pnlRevenueCard.setLayout(null);
 
         lblRevenueIcon.setFont(new java.awt.Font("SansSerif", 1, 18));
-        lblRevenueIcon.setBackground(new java.awt.Color(220, 229, 245));
+        lblRevenueIcon.setBackground(new java.awt.Color(255, 255, 255));
         lblRevenueIcon.setForeground(new java.awt.Color(30, 58, 110));
         lblRevenueIcon.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        lblRevenueIcon.setText("$");
         pnlRevenueCard.add(lblRevenueIcon);
         lblRevenueIcon.setBounds(18, 16, 48, 48);
 
@@ -589,11 +577,11 @@ public class FrmDashboard extends javax.swing.JFrame {
 
         pack();
         setLocationRelativeTo(null);
-    }// </editor-fold>//GEN-END:initComponents
+    }
 
-    private void pnlLogoutMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_pnlLogoutMouseClicked
+    private void pnlLogoutMouseClicked(java.awt.event.MouseEvent evt) {
         dispose();
-    }//GEN-LAST:event_pnlLogoutMouseClicked
+    }
 
     public static void main(String[] args) {
         try {
@@ -604,11 +592,11 @@ public class FrmDashboard extends javax.swing.JFrame {
                 }
             }
         } catch (ReflectiveOperationException | UnsupportedLookAndFeelException ex) {
-            java.util.logging.Logger.getLogger(FrmDashboard.class.getName())
+            java.util.logging.Logger.getLogger(FrmDashboard_1.class.getName())
                     .log(java.util.logging.Level.SEVERE, null, ex);
         }
 
-        java.awt.EventQueue.invokeLater(() -> new FrmDashboard().setVisible(true));
+        java.awt.EventQueue.invokeLater(() -> new FrmDashboard_1().setVisible(true));
     }
 
     static class CircleLabel extends JLabel {
@@ -633,7 +621,7 @@ public class FrmDashboard extends javax.swing.JFrame {
         }
     }
 
-    // Variables declaration - do not modify//GEN-BEGIN:variables
+
     private javax.swing.JButton btnViewAll;
     private javax.swing.JLabel lblAppointments;
     private javax.swing.JLabel lblAppointmentsIcon;
@@ -704,5 +692,5 @@ public class FrmDashboard extends javax.swing.JFrame {
     private javax.swing.JPanel pnlTable;
     private javax.swing.JPanel pnlTop;
     private javax.swing.JPanel pnlTotalCard;
-    // End of variables declaration//GEN-END:variables
+
 }
