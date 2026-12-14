@@ -145,11 +145,10 @@ public class FrmAddPatient extends javax.swing.JFrame {
         title.setBounds(70, 20, 135, 42);
         p.add(title);
 
-        String[] icons = {"\u2302", "\u263a", "\u25a6", "\u2263", "\u25c9", "\u2699"};
         String[] names = {"Dashboard", "Patients", "Appointments", "Invoices", "Notifications", "Settings"};
         int y = 94;
         for (int i = 0; i < names.length; i++) {
-            p.add(menuItem(icons[i], names[i], y, i == 1));
+            p.add(menuItem(names[i], y, i == 1));
             y += 48;
         }
 
@@ -157,11 +156,11 @@ public class FrmAddPatient extends javax.swing.JFrame {
         sep.setForeground(new java.awt.Color(94, 127, 190));
         sep.setBounds(16, 515, 183, 1);
         p.add(sep);
-        p.add(menuItem("\u21e5", "Logout", 530, false));
+        p.add(menuItem("Logout", 530, false));
         return p;
     }
 
-    private JPanel menuItem(String icon, String text, int y, boolean active) {
+    private JPanel menuItem(String text, int y, boolean active) {
         JPanel item = new JPanel(null) {
             @Override
             protected void paintComponent(Graphics g) {
@@ -178,17 +177,11 @@ public class FrmAddPatient extends javax.swing.JFrame {
         item.setOpaque(false);
 
         Color fg = active ? new java.awt.Color(30, 58, 110) : new java.awt.Color(255, 255, 255);
-        JLabel ic = new JLabel(icon, SwingConstants.CENTER);
-        ic.setFont(new Font("Segoe UI Symbol", Font.PLAIN, 15));
-        ic.setForeground(fg);
-        ic.setBounds(22, 6, 26, 28);
-
         JLabel tx = new JLabel(text);
         tx.setFont(new Font("Segoe UI", active ? Font.BOLD : Font.PLAIN, 13));
         tx.setForeground(fg);
         tx.setBounds(58, 5, 140, 30);
 
-        item.add(ic);
         item.add(tx);
         item.setCursor(Cursor.getPredefinedCursor(Cursor.HAND_CURSOR));
         return item;
@@ -244,11 +237,11 @@ public class FrmAddPatient extends javax.swing.JFrame {
                 return false;
             }
         };
-        model.addRow(new Object[]{"Ahmad Ali", "0791234567", "25", "\ud83d\udc41      \u270e      \ud83d\uddd1"});
-        model.addRow(new Object[]{"Sara Ahmad", "0789876543", "30", "\ud83d\udc41      \u270e      \ud83d\uddd1"});
-        model.addRow(new Object[]{"Mohamad Noor", "0795554433", "28", "\ud83d\udc41      \u270e      \ud83d\uddd1"});
-        model.addRow(new Object[]{"Lina Hasan", "0777654321", "26", "\ud83d\udc41      \u270e      \ud83d\uddd1"});
-        model.addRow(new Object[]{"Omar Saleh", "0781122334", "32", "\ud83d\udc41      \u270e      \ud83d\uddd1"});
+        model.addRow(new Object[]{"Ahmad Ali", "0791234567", "25", ""});
+        model.addRow(new Object[]{"Sara Ahmad", "0789876543", "30", ""});
+        model.addRow(new Object[]{"Mohamad Noor", "0795554433", "28", ""});
+        model.addRow(new Object[]{"Lina Hasan", "0777654321", "26", ""});
+        model.addRow(new Object[]{"Omar Saleh", "0781122334", "32", ""});
 
         tblPatients = new JTable(model);
         tblPatients.setRowHeight(62);
@@ -349,17 +342,6 @@ public class FrmAddPatient extends javax.swing.JFrame {
         title.setForeground(new java.awt.Color(30, 58, 110));
         title.setBounds(28, 24, 300, 28);
         card.add(title);
-
-        JButton close = new JButton("\u2715");
-        close.setFont(new Font("Segoe UI Symbol", Font.PLAIN, 13));
-        close.setForeground(new java.awt.Color(85, 85, 85));
-        close.setBorderPainted(false);
-        close.setContentAreaFilled(false);
-        close.setFocusPainted(false);
-        close.setCursor(Cursor.getPredefinedCursor(Cursor.HAND_CURSOR));
-        close.setBounds(376, 24, 30, 28);
-        close.addActionListener(e -> hideForm());
-        card.add(close);
 
         txtName = field("Enter full name");
         txtPhone = field("Enter phone number");
@@ -556,7 +538,7 @@ public class FrmAddPatient extends javax.swing.JFrame {
             JOptionPane.showMessageDialog(this, "Age must be a number.", "Warning", JOptionPane.WARNING_MESSAGE);
             return;
         }
-        model.addRow(new Object[]{name, phone, age, "\ud83d\udc41      \u270e      \ud83d\uddd1"});
+        model.addRow(new Object[]{name, phone, age, ""});
         hideForm();
     }
 
