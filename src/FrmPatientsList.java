@@ -49,37 +49,37 @@ public class FrmPatientsList extends javax.swing.JFrame {
         lblName1 = new javax.swing.JLabel();
         lblPhone1 = new javax.swing.JLabel();
         lblAge1 = new javax.swing.JLabel();
-        lblView1 = new EyeLabel();
+        lblView1 = new javax.swing.JLabel();
         lblEdit1 = new javax.swing.JLabel();
-        lblDelete1 = new TrashLabel();
+        lblDelete1 = new javax.swing.JLabel();
         pnlRow2 = new javax.swing.JPanel();
         lblName2 = new javax.swing.JLabel();
         lblPhone2 = new javax.swing.JLabel();
         lblAge2 = new javax.swing.JLabel();
-        lblView2 = new EyeLabel();
+        lblView2 = new javax.swing.JLabel();
         lblEdit2 = new javax.swing.JLabel();
-        lblDelete2 = new TrashLabel();
+        lblDelete2 = new javax.swing.JLabel();
         pnlRow3 = new javax.swing.JPanel();
         lblName3 = new javax.swing.JLabel();
         lblPhone3 = new javax.swing.JLabel();
         lblAge3 = new javax.swing.JLabel();
-        lblView3 = new EyeLabel();
+        lblView3 = new javax.swing.JLabel();
         lblEdit3 = new javax.swing.JLabel();
-        lblDelete3 = new TrashLabel();
+        lblDelete3 = new javax.swing.JLabel();
         pnlRow4 = new javax.swing.JPanel();
         lblName4 = new javax.swing.JLabel();
         lblPhone4 = new javax.swing.JLabel();
         lblAge4 = new javax.swing.JLabel();
-        lblView4 = new EyeLabel();
+        lblView4 = new javax.swing.JLabel();
         lblEdit4 = new javax.swing.JLabel();
-        lblDelete4 = new TrashLabel();
+        lblDelete4 = new javax.swing.JLabel();
         pnlRow5 = new javax.swing.JPanel();
         lblName5 = new javax.swing.JLabel();
         lblPhone5 = new javax.swing.JLabel();
         lblAge5 = new javax.swing.JLabel();
-        lblView5 = new EyeLabel();
+        lblView5 = new javax.swing.JLabel();
         lblEdit5 = new javax.swing.JLabel();
-        lblDelete5 = new TrashLabel();
+        lblDelete5 = new javax.swing.JLabel();
         lblPrev = new javax.swing.JLabel();
         lblPage1 = new javax.swing.JLabel();
         lblPage2 = new javax.swing.JLabel();
@@ -119,7 +119,6 @@ public class FrmPatientsList extends javax.swing.JFrame {
         lblDashboardIcon.setFont(new java.awt.Font("SansSerif", 0, 16));
         lblDashboardIcon.setForeground(new java.awt.Color(255, 255, 255));
         lblDashboardIcon.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        lblDashboardIcon.setText("\u2302");
         pnlDashboard.add(lblDashboardIcon);
         lblDashboardIcon.setBounds(14, 5, 28, 28);
 
@@ -141,7 +140,6 @@ public class FrmPatientsList extends javax.swing.JFrame {
         lblPatientsIcon.setFont(new java.awt.Font("SansSerif", 0, 16));
         lblPatientsIcon.setForeground(new java.awt.Color(30, 58, 110));
         lblPatientsIcon.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        lblPatientsIcon.setText("\u263a");
         pnlPatients.add(lblPatientsIcon);
         lblPatientsIcon.setBounds(14, 5, 28, 28);
 
@@ -162,7 +160,6 @@ public class FrmPatientsList extends javax.swing.JFrame {
         lblAppointmentsIcon.setFont(new java.awt.Font("SansSerif", 0, 16));
         lblAppointmentsIcon.setForeground(new java.awt.Color(255, 255, 255));
         lblAppointmentsIcon.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        lblAppointmentsIcon.setText("\u25a6");
         pnlAppointments.add(lblAppointmentsIcon);
         lblAppointmentsIcon.setBounds(14, 5, 28, 28);
 
@@ -183,7 +180,6 @@ public class FrmPatientsList extends javax.swing.JFrame {
         lblInvoicesIcon.setFont(new java.awt.Font("SansSerif", 0, 16));
         lblInvoicesIcon.setForeground(new java.awt.Color(255, 255, 255));
         lblInvoicesIcon.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        lblInvoicesIcon.setText("\u2263");
         pnlInvoices.add(lblInvoicesIcon);
         lblInvoicesIcon.setBounds(14, 5, 28, 28);
 
@@ -204,7 +200,6 @@ public class FrmPatientsList extends javax.swing.JFrame {
         lblNotificationsIcon.setFont(new java.awt.Font("SansSerif", 0, 16));
         lblNotificationsIcon.setForeground(new java.awt.Color(255, 255, 255));
         lblNotificationsIcon.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        lblNotificationsIcon.setText("\u25c9");
         pnlNotifications.add(lblNotificationsIcon);
         lblNotificationsIcon.setBounds(14, 5, 28, 28);
 
@@ -225,7 +220,6 @@ public class FrmPatientsList extends javax.swing.JFrame {
         lblSettingsIcon.setFont(new java.awt.Font("SansSerif", 0, 16));
         lblSettingsIcon.setForeground(new java.awt.Color(255, 255, 255));
         lblSettingsIcon.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        lblSettingsIcon.setText("\u2699");
         pnlSettings.add(lblSettingsIcon);
         lblSettingsIcon.setBounds(14, 5, 28, 28);
 
@@ -257,7 +251,6 @@ public class FrmPatientsList extends javax.swing.JFrame {
         lblLogoutIcon.setFont(new java.awt.Font("SansSerif", 0, 16));
         lblLogoutIcon.setForeground(new java.awt.Color(255, 255, 255));
         lblLogoutIcon.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        lblLogoutIcon.setText("\u21e5");
         pnlLogout.add(lblLogoutIcon);
         lblLogoutIcon.setBounds(14, 5, 28, 28);
 
@@ -277,7 +270,6 @@ public class FrmPatientsList extends javax.swing.JFrame {
         lblSearchIcon.setFont(new java.awt.Font("SansSerif", 0, 20));
         lblSearchIcon.setForeground(new java.awt.Color(122, 136, 165));
         lblSearchIcon.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        lblSearchIcon.setText("\u2315");
         pnlRoot.add(lblSearchIcon);
         lblSearchIcon.setBounds(844, 34, 32, 32);
 
@@ -383,7 +375,6 @@ public class FrmPatientsList extends javax.swing.JFrame {
         lblEdit1.setFont(new java.awt.Font("SansSerif", 0, 18));
         lblEdit1.setForeground(new java.awt.Color(30, 58, 110));
         lblEdit1.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        lblEdit1.setText("\u270e");
         lblEdit1.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         lblEdit1.addMouseListener(new java.awt.event.MouseAdapter() {
             public void mouseClicked(java.awt.event.MouseEvent evt) {
@@ -443,7 +434,6 @@ public class FrmPatientsList extends javax.swing.JFrame {
         lblEdit2.setFont(new java.awt.Font("SansSerif", 0, 18));
         lblEdit2.setForeground(new java.awt.Color(30, 58, 110));
         lblEdit2.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        lblEdit2.setText("\u270e");
         lblEdit2.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         lblEdit2.addMouseListener(new java.awt.event.MouseAdapter() {
             public void mouseClicked(java.awt.event.MouseEvent evt) {
@@ -503,7 +493,6 @@ public class FrmPatientsList extends javax.swing.JFrame {
         lblEdit3.setFont(new java.awt.Font("SansSerif", 0, 18));
         lblEdit3.setForeground(new java.awt.Color(30, 58, 110));
         lblEdit3.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        lblEdit3.setText("\u270e");
         lblEdit3.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         lblEdit3.addMouseListener(new java.awt.event.MouseAdapter() {
             public void mouseClicked(java.awt.event.MouseEvent evt) {
@@ -563,7 +552,6 @@ public class FrmPatientsList extends javax.swing.JFrame {
         lblEdit4.setFont(new java.awt.Font("SansSerif", 0, 18));
         lblEdit4.setForeground(new java.awt.Color(30, 58, 110));
         lblEdit4.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        lblEdit4.setText("\u270e");
         lblEdit4.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         lblEdit4.addMouseListener(new java.awt.event.MouseAdapter() {
             public void mouseClicked(java.awt.event.MouseEvent evt) {
@@ -623,7 +611,6 @@ public class FrmPatientsList extends javax.swing.JFrame {
         lblEdit5.setFont(new java.awt.Font("SansSerif", 0, 18));
         lblEdit5.setForeground(new java.awt.Color(30, 58, 110));
         lblEdit5.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        lblEdit5.setText("\u270e");
         lblEdit5.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         lblEdit5.addMouseListener(new java.awt.event.MouseAdapter() {
             public void mouseClicked(java.awt.event.MouseEvent evt) {
@@ -795,32 +782,6 @@ public class FrmPatientsList extends javax.swing.JFrame {
             g2.setRenderingHint(RenderingHints.KEY_ANTIALIASING, RenderingHints.VALUE_ANTIALIAS_ON);
             g2.setColor(getBackground());
             g2.fillOval(0, 0, getWidth() - 1, getHeight() - 1);
-            g2.dispose();
-            super.paintComponent(g);
-        }
-    }
-
-    static class EyeLabel extends JLabel {
-        @Override protected void paintComponent(Graphics g) {
-            Graphics2D g2 = (Graphics2D) g.create();
-            g2.setRenderingHint(RenderingHints.KEY_ANTIALIASING, RenderingHints.VALUE_ANTIALIAS_ON);
-            g2.setColor(getForeground());
-            g2.setStroke(new BasicStroke(1.5f));
-            g2.drawOval(4, 7, 22, 14);
-            g2.fillOval(11, 10, 8, 8);
-            g2.dispose();
-            super.paintComponent(g);
-        }
-    }
-
-    static class TrashLabel extends JLabel {
-        @Override protected void paintComponent(Graphics g) {
-            Graphics2D g2 = (Graphics2D) g.create();
-            g2.setRenderingHint(RenderingHints.KEY_ANTIALIASING, RenderingHints.VALUE_ANTIALIAS_ON);
-            g2.setColor(getForeground());
-            g2.setStroke(new BasicStroke(1.5f));
-            g2.fillRect(3, 6, 17, 2);
-            g2.drawRect(6, 10, 11, 13);
             g2.dispose();
             super.paintComponent(g);
         }
