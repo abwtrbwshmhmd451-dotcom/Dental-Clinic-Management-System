@@ -45,14 +45,14 @@ public class FrmAppointments extends javax.swing.JFrame {
         pnlSidebar = new GradientPanel();
         pnlLogo = new CirclePanel();
         lblBrand = new javax.swing.JLabel();
-        itemDashboard = new NavItem("⌂", "Dashboard");
-        itemPatients = new NavItem("☺", "Patients");
-        itemAppointments = new NavItem("▦", "Appointments");
-        itemInvoices = new NavItem("≣", "Invoices");
-        itemNotifications = new NavItem("◉", "Notifications");
-        itemSettings = new NavItem("⚙", "Settings");
+        itemDashboard = new NavItem("Dashboard");
+        itemPatients = new NavItem("Patients");
+        itemAppointments = new NavItem("Appointments");
+        itemInvoices = new NavItem("Invoices");
+        itemNotifications = new NavItem("Notifications");
+        itemSettings = new NavItem("Settings");
         pnlDivider = new javax.swing.JPanel();
-        itemLogout = new NavItem("⇥", "Logout");
+        itemLogout = new NavItem("Logout");
         pnlContent = new javax.swing.JPanel();
         lblPageTitle = new javax.swing.JLabel();
         btnNewAppointment = new FlatButton();
@@ -179,7 +179,6 @@ public class FrmAppointments extends javax.swing.JFrame {
         btnPrev.setBackground(new java.awt.Color(255, 255, 255));
         btnPrev.setBorderColor(new java.awt.Color(213, 223, 236));
         btnPrev.setForeground(new java.awt.Color(30, 58, 110));
-        btnPrev.setIcon(new ChevronIcon(true, new java.awt.Color(30, 58, 110)));
         btnPrev.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btnPrevActionPerformed(evt);
@@ -204,7 +203,6 @@ public class FrmAppointments extends javax.swing.JFrame {
         btnNext.setBackground(new java.awt.Color(255, 255, 255));
         btnNext.setBorderColor(new java.awt.Color(213, 223, 236));
         btnNext.setForeground(new java.awt.Color(30, 58, 110));
-        btnNext.setIcon(new ChevronIcon(false, new java.awt.Color(30, 58, 110)));
         btnNext.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btnNextActionPerformed(evt);
@@ -375,7 +373,6 @@ public class FrmAppointments extends javax.swing.JFrame {
 
             pnlDlgCard = new ShadowPanel(18, 0);
             lblDlgTitle = new javax.swing.JLabel();
-            lblDlgClose = new javax.swing.JLabel();
             lblDlgPatient = new javax.swing.JLabel();
             cmbDlgPatient = new ComboField();
             lblDlgDentist = new javax.swing.JLabel();
@@ -399,19 +396,6 @@ public class FrmAppointments extends javax.swing.JFrame {
             lblDlgTitle.setText("New Appointment");
             pnlDlgCard.add(lblDlgTitle);
             lblDlgTitle.setBounds(33, 26, 250, 28);
-
-            lblDlgClose.setFont(new java.awt.Font("Segoe UI Symbol", 0, 14));
-            lblDlgClose.setForeground(new java.awt.Color(107, 122, 153));
-            lblDlgClose.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-            lblDlgClose.setText("✕");
-            lblDlgClose.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
-            lblDlgClose.addMouseListener(new java.awt.event.MouseAdapter() {
-                public void mouseClicked(java.awt.event.MouseEvent evt) {
-                    lblDlgCloseMouseClicked(evt);
-                }
-            });
-            pnlDlgCard.add(lblDlgClose);
-            lblDlgClose.setBounds(383, 26, 30, 28);
 
             lblDlgPatient.setFont(new java.awt.Font("Segoe UI", 1, 12));
             lblDlgPatient.setForeground(new java.awt.Color(30, 58, 110));
@@ -519,10 +503,6 @@ public class FrmAppointments extends javax.swing.JFrame {
                     javax.swing.JComponent.WHEN_IN_FOCUSED_WINDOW);
         }
 
-        private void lblDlgCloseMouseClicked(java.awt.event.MouseEvent evt) {
-            dispose();
-        }
-
         private void btnDlgCancelActionPerformed(java.awt.event.ActionEvent evt) {
             dispose();
         }
@@ -551,7 +531,6 @@ public class FrmAppointments extends javax.swing.JFrame {
 
         private ShadowPanel pnlDlgCard;
         private javax.swing.JLabel lblDlgTitle;
-        private javax.swing.JLabel lblDlgClose;
         private javax.swing.JLabel lblDlgPatient;
         private ComboField cmbDlgPatient;
         private javax.swing.JLabel lblDlgDentist;
@@ -737,15 +716,13 @@ public class FrmAppointments extends javax.swing.JFrame {
     }
 
     private static class NavItem extends javax.swing.JPanel {
-        private final String icon;
         private final String text;
         private boolean selected;
         private boolean hover;
         private Color selectedBackground = new java.awt.Color(255, 255, 255);
         private Color selectedForeground = new java.awt.Color(30, 58, 110);
 
-        NavItem(String icon, String text) {
-            this.icon = icon;
+        NavItem(String text) {
             this.text = text;
             setLayout(null);
             setOpaque(false);
@@ -789,11 +766,8 @@ public class FrmAppointments extends javax.swing.JFrame {
                 g2.fillRoundRect(0, 0, getWidth(), getHeight(), 16, 16);
             }
             g2.setColor(selected ? selectedForeground : fg);
-            g2.setFont(new java.awt.Font("Segoe UI Symbol", 0, 13));
-            FontMetrics fm = g2.getFontMetrics();
-            g2.drawString(icon, 22, (getHeight() + fm.getAscent() - fm.getDescent()) / 2);
             g2.setFont(getFont());
-            fm = g2.getFontMetrics();
+            FontMetrics fm = g2.getFontMetrics();
             g2.drawString(text, 52, (getHeight() + fm.getAscent() - fm.getDescent()) / 2);
             g2.dispose();
         }
@@ -886,40 +860,6 @@ public class FrmAppointments extends javax.swing.JFrame {
             }
             g2.dispose();
             super.paintComponent(g);
-        }
-    }
-
-    private static class ChevronIcon implements javax.swing.Icon {
-        private final boolean left;
-        private final Color color;
-
-        ChevronIcon(boolean left, Color color) {
-            this.left = left;
-            this.color = color;
-        }
-
-        @Override
-        public int getIconWidth() {
-            return 10;
-        }
-
-        @Override
-        public int getIconHeight() {
-            return 14;
-        }
-
-        @Override
-        public void paintIcon(Component c, Graphics g, int x, int y) {
-            Graphics2D g2 = aa(g);
-            g2.setRenderingHint(RenderingHints.KEY_STROKE_CONTROL, RenderingHints.VALUE_STROKE_PURE);
-            g2.setColor(color);
-            g2.setStroke(new BasicStroke(2f, BasicStroke.CAP_ROUND, BasicStroke.JOIN_ROUND));
-            if (left) {
-                g2.drawPolyline(new int[]{x + 7, x + 3, x + 7}, new int[]{y + 2, y + 7, y + 12}, 3);
-            } else {
-                g2.drawPolyline(new int[]{x + 3, x + 7, x + 3}, new int[]{y + 2, y + 7, y + 12}, 3);
-            }
-            g2.dispose();
         }
     }
 
