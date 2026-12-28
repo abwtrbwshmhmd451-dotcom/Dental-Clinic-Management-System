@@ -602,6 +602,7 @@ public class FrmAppointments extends javax.swing.JFrame {
     private void jButton8ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton8ActionPerformed
   FrmNewAppointments Appo=new FrmNewAppointments();
         Appo.setVisible(true);
+         this.dispose();
     
     }//GEN-LAST:event_jButton8ActionPerformed
 
