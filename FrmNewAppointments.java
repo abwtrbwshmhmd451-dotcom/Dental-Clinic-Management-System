@@ -120,7 +120,8 @@ public class FrmNewAppointments extends javax.swing.JFrame {
     }// </editor-fold>//GEN-END:initComponents
 
     private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
-       System.exit(0);
+           new FrmAppointments().setVisible(true);
+this.dispose();
     }//GEN-LAST:event_jButton1ActionPerformed
 
     private void jButton2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton2ActionPerformed
@@ -148,8 +149,7 @@ if (errorMessage != null) {
         txtPatient.requestFocus();
     } else if (errorMessage.contains("dentist")) {
         cmbDentist.requestFocus();
-    } else if (errorMessage.contains("Date")) {
-        txtDate.requestFocus();
+ } else if (!dateText.matches("\\d{4}-\\d{2}-\\d{2}")) {
     } else {
         cmbTime.requestFocus();
     }
