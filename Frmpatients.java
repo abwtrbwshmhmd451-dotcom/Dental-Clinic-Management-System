@@ -560,6 +560,7 @@ public class Frmpatients extends javax.swing.JFrame {
     private void jButton4ActionPerformed(java.awt.event.ActionEvent evt) {                                         
         FrmAddpatient patient=new FrmAddpatient();
         patient.setVisible(true);
+        this.dispose();
         
     }                                        
 
