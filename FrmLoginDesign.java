@@ -248,9 +248,7 @@ if (name.equals("admin") && password.equals("1234")) {
     javax.swing.JOptionPane.showMessageDialog(this, "Invalid username and password");
 }
       
-        FrmDashboard dashboard=new FrmDashboard();
-        dashboard.setVisible(true);
-        this.setVisible(false);    
+           
     }//GEN-LAST:event_btnloginActionPerformed
 
     private void txtNameActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtNameActionPerformed
